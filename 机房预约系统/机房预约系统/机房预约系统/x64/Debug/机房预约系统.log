@@ -1,0 +1,13 @@
+﻿  manager.cpp
+  orderFile.cpp
+F:\找工作\c++\communication\communication\机房预约系统\机房预约系统\orderFile.cpp(32,10): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+F:\找工作\c++\communication\communication\机房预约系统\机房预约系统\orderFile.cpp(44,25): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+F:\找工作\c++\communication\communication\机房预约系统\机房预约系统\orderFile.cpp(53,19): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+F:\找工作\c++\communication\communication\机房预约系统\机房预约系统\orderFile.cpp(62,21): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+F:\找工作\c++\communication\communication\机房预约系统\机房预约系统\orderFile.cpp(71,20): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+F:\找工作\c++\communication\communication\机房预约系统\机房预约系统\orderFile.cpp(80,20): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  student.cpp
+  teacher.cpp
+  机房预约系统.cpp
+  正在生成代码...
+  机房预约系统.vcxproj -> F:\找工作\c++\communication\communication\机房预约系统\机房预约系统\x64\Debug\机房预约系统.exe
